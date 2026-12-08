@@ -47,7 +47,7 @@
 | 视觉与实验 | Python、OpenCV、PyTorch / Ultralytics、RT-DETR；番茄检测数据处理、训练配置、结构对比与评估 |
 | 硬件设计 | 嘉立创 EDA、Altium Designer；原理图与 PCB 设计、电源设计、通信与传感器接口集成；二至四层 PCB 设计实践 |
 | 机械设计 | SolidWorks；机器人机构设计及软硬件协同调试 |
-| 开发工具 | STM32CubeMX、CCS / SysConfig、VS Code Embedded IDE、Git；FreeRTOS 配置与示例学习 |
+| 开发工具 | STM32CubeMX、CCS / SysConfig、VS Code Embedded IDE、Git；FreeRTOS |
 | 上位机与应用探索 | Java、JavaFX、WebSocket；轨迹处理与学情分析可视化 |
 
 主要使用 **C、Python**；另有 **C++、Java、MATLAB** 的学习与使用经历。
